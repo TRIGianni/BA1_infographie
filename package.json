@@ -1,0 +1,17 @@
+{
+  "name": "TD",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest --watchAll"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "ts-jest": "^29.4.0",
+    "typescript": "^5.5.3"
+  },
+  "private": true
+}
