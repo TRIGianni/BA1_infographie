@@ -1,10 +1,16 @@
-import {majoriteCivile} from '../index';
+import {estPairEtPositif} from '../index';
 
-describe('Vérifier la majorité civile', () => {
-    test('Tester si une personne est majeur', () => {
-        expect(majoriteCivile(19)).toEqual("Majeur")
+describe('Vérifier un nombre s’il est pair et positif', () => {
+    test('Le nombre est pair et positif', () => {
+        expect(estPairEtPositif(10)).toEqual(true);
     });
-    test('Tester si une personne est mineur', () => {
-        expect(majoriteCivile(16)).toEqual("Mineur")
+    test('Le nombre pair et négatif', () => {
+        expect(estPairEtPositif(-10)).toEqual(false);
     });
+
+    test('Le nombre impair et positif', () => {
+        expect(estPairEtPositif(11)).toEqual(false);
+    });
+
+
 });
