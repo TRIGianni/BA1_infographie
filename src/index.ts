@@ -1,8 +1,23 @@
-export function majoriteCivile(age: number) {
-    if(age>=18) {
-        return "Majeur"
+export function estPairEtPositif(nombre: number):boolean {
+
+    let estPair : boolean;
+
+    let reste = nombre%2;
+    if (reste==0) {
+        estPair =true;
     }
     else {
-        return "Mineur"
+        estPair = false
     }
+
+    let positif = nombre>0;
+    let pairEtPosisif = estPair&&positif;
+
+    if(pairEtPosisif){
+        return true;
+    }
+    else {
+        return false;
+    }
+
 }
